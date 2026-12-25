@@ -46,7 +46,7 @@ Schedule a post instead of publishing it at once, and add a first comment:
           api-key: ${{ secrets.SOCIAL_MEDIA_STUDIO_API_KEY }}
           platform: TWITTER
           text: "Version 2.0 ships today."
-          scheduled-at: "2026-12-20T09:00:00Z"
+          scheduled-at: "2027-06-01T09:00:00Z"
           first-comment: "Changelog: https://example.com/changelog"
 ```
 
